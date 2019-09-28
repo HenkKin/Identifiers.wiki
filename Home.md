@@ -18,7 +18,7 @@ Identifiers has no dependencies.
 To use it:
 
 ```csharp
-using Identifier;
+using Identifiers;
 
 public class Order
 {
